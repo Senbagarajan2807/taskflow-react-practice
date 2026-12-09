@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+}
+
+
+body{
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+
+}
+
+h1 {
+  color: #2563eb;
+}
+
+button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 6px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+button:hover {
+  background: #1d4ed8;
+}
+input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.app {
+  width: 500px;
+  margin: 80px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+.task-input {
+  display: flex;
+  gap: 10px;
+  margin: 25px 0;
+}
+.filters {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.filters button {
+    background: #64748b;
+}
+
+.filters button:hover {
+    background: #334155;
+}
+
+
+
+.filters {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.filters button {
+    background: #64748b;
+}
+
+.filters button:hover {
+    background: #334155;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    margin: 10px 0;
+    background: #f1f5f9;
+    border-radius: 6px;
+}
+
+.task-item p {
+    flex: 1;
+    margin: 0;
+}
+
+.task-item input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.task-item button {
+    background: #dc2626;
+}
+
+.task-item button:hover {
+    background: #b91c1c;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
